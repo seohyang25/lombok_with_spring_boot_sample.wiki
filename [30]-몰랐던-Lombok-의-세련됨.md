@@ -46,3 +46,19 @@ public @interface Data {
 	String staticConstructor() default "";
 }
 ```
+
+filed 별 다른 기준을 적용 하고 싶은 경우
+```
+@Data
+public class BookMk4 {
+    @Getter(AccessLevel.PROTECTED)
+    @Setter(AccessLevel.PROTECTED)
+    private String isbn;
+
+    private String title;
+
+    private String author;
+
+    private int page;
+}
+```
