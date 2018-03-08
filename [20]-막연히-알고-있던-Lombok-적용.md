@@ -1,3 +1,5 @@
+```
+
 @ToString
 @EqualsAndHashCode
 public class BookMk2 {
@@ -17,3 +19,4 @@ public class BookMk2 {
     @Setter
     private int page;
 }
+```
