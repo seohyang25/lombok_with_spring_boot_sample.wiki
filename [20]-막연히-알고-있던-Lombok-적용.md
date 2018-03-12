@@ -21,7 +21,7 @@ public class BookMk2 {
 }
 ```
 
-BookMk2.class @target directory
+compiled BookMk2.class @target directory
 ```
 public class BookMk2 {
     private String isbn;
