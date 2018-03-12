@@ -1,3 +1,7 @@
+@Value annotation 이, Immutable Class 로 만들어 준다.
+
+맴버 변수도, private final 로 바꾼다.
+
 BookMk5.java
 ```
 @Value
